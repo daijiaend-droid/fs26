@@ -1,0 +1,12 @@
+[package]
+name = "gartool"
+version = "0.2.0"
+edition = "2021"
+
+[lib]
+name = "gartool"
+crate-type = ["cdylib"]
+
+[dependencies]
+jni = "0.21"
+gar-lib = { git = "https://github.com/Paint-a-Farm/gar-lib", rev = "main" }
